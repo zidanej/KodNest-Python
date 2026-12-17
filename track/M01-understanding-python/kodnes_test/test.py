@@ -1,0 +1,1 @@
+print("Second day of python")
